@@ -1,0 +1,37 @@
+# --- Sensitive / per-machine state (NEVER commit) ---
+chrome_profile/
+.claude/
+*.env
+.env
+
+# --- Dependencies (regenerate with `npm install` / `pip install`) ---
+node_modules/
+__pycache__/
+*.pyc
+
+# --- Runtime artefacts ---
+kiwi_capture/
+kiwi_test/
+
+# --- Logs ---
+*.log
+
+# --- Private inputs (per the project owner — exclude URL lists) ---
+elementor_urls.txt
+figma_urls.txt
+
+# --- Backups and previous-version files ---
+*.bak
+*_OLD.*
+*_OLD_*.*
+~$*
+
+# --- Throwaway debug / one-off scripts ---
+_*.mjs
+_*.py
+
+# --- Editor / OS noise ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

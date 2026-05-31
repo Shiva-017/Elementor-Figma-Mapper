@@ -1,0 +1,1508 @@
+{
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/_adraft/": {
+    "winner_index": 3,
+    "confidence": "low",
+    "reasoning": "The page is a generic Medkids_Staging test/draft page with no specific topic; candidate 3 'medkids dedication' shares the Medkids brand and generic 'body/header/title' structure, making it the closest match though weak.",
+    "picked_file": "medkids   dedication"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/accordion-like-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Accordion like Body Parts' and frame 'ACCORDION-LIKE ORGANS' exactly match the Elementor page title and heading.",
+    "picked_file": "Accordion like Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/activity-page/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Jiabei (Activities Page)' matches the Activity_Page title and shares specific game content: Face Puzzle (Face_Puzzle.png) and Balancing Game (Balancing_game.png).",
+    "picked_file": "Jiabei (Activities Page)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/ambulance-helpers/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Feven MEDKids (EMT) Requirements' matches the ambulance/emergency medical theme, and its frame names (left_arrow, right_arrow, audio_circle, Header) align with the page's Vector_Left/Right and audio icon image assets.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/being_an_ems/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "The page is titled 'Being_an_EMS' and Candidate 1 is 'Feven MEDKids (EMT) Requirements' — EMS/EMT topic and MEDKids branding align directly, with matching landing page structure.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/big-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Big Body Parts' and frame 'BIG BODY PARTS' exactly match the Elementor page title and topic about large body structures.",
+    "picked_file": "Big Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/big-energy-body-parts-2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Big Energy Body Parts' exactly matches the page title, and its frame names and on-canvas text (Brain, Skeletal Muscle, Navigator) align directly with the page's content.",
+    "picked_file": "Big Energy Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/big-energy-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Big Energy Body Parts' exactly matches the page title, and its on-canvas text (Brain, Skeletal Muscle) and frame names (Big Energy Body parts - main, Navigator) align directly.",
+    "picked_file": "Big Energy Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-21668/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Blood Organs' exactly matches the page title, and its frames (BLOOD ORGANS, Kidney) and 'Bone Factory'/'Liver' text align with the page's bone marrow factory and organ headings.",
+    "picked_file": "Blood Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/blood-system-doctors/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "Candidate 0 ('Hope's Page') focuses on how the body fights viruses, fighter cells, and 'resources and activities'—aligning with the page's immunologist/infectious disease/epidemiologist doctor content, but no candidate clearly matches 'Blood System Doctors' specifically.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/blood-system-works/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'How the Blood System Works' and frame name match the Elementor page title exactly, plus shared 'Audio Icon' and blood/circulatory topic.",
+    "picked_file": "How the Blood System Works   Adi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body-parts-that-help-you-stand/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Standing Organs' has on-canvas text 'STAND | BODY PARTS | HOW DOES IT HELP?' directly matching the page topic 'Body Parts That Help You Stand', and has the highest TF-IDF score.",
+    "picked_file": "Standing Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body-parts-that-help-you-stand-duplicate-734/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Standing Organs' has prominent text 'STAND | BODY PARTS | HOW DOES IT HELP?' directly matching the page topic 'Body Parts That Help You Stand', and its file name explicitly concerns standing.",
+    "picked_file": "Standing Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=30676": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 ('Hope's Page') centers on 'HOW THE BODY FIGHTS VIRUSES' with fighter cells and resources, matching the Body_Invaders topic of viruses/bacteria; no candidate names 'Body Invaders' but this is the only one about body invaders/immune defense.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders-copy-copy-copy/": {
+    "winner_index": 1,
+    "confidence": "medium",
+    "reasoning": "The page is titled 'body invaders' (pathogens/viruses), and Candidate 1 'Hope's Page' features 'HOW THE BODY FIGHTS VIRUSES' and 'fighter cells'—directly about the body's defense against invaders.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_bacteria/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The page is about bacteria/body invaders; no candidate covers bacteria, but Candidate 0 (Hope's Page) is thematically closest with 'how the body fights viruses' and fighter cells, the only immune/pathogen-related design.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_bacteria_2/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The Elementor page is about bacteria/body invaders; Candidate 0 'Hope's Page' covers how the body fights viruses with fighter cells, the closest topical match, but none truly match the bacteria infections content.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_cancer/": {
+    "winner_index": 4,
+    "confidence": "low",
+    "reasoning": "None of the candidates are specifically about cancer; candidate 4 is the closest topically as it deals with cells dividing/expanding ('Adele the cell... expand to more galore'), aligning loosely with cancer being a cell that divides uncontrollably.",
+    "picked_file": "Cells in the Human Body   Yash"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_cancer_2/": {
+    "winner_index": 2,
+    "confidence": "none",
+    "reasoning": "The page is about cancer (leukemia, brain tumor, lymphoma, bone cancer) within the Body_Invaders series; none of the candidates address cancer—closest topical overlap is generic cell content in 'Tiniest Body Parts' but it's not a real match.",
+    "picked_file": "Tiniest Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_fungi/": {
+    "winner_index": 2,
+    "confidence": "none",
+    "reasoning": "The page is about Body Invaders Fungi, but no candidate covers fungi or body invaders; Hope's Page on fighting viruses is the closest topical neighbor but still not a match.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_fungi_2/": {
+    "winner_index": 3,
+    "confidence": "none",
+    "reasoning": "The page is about fungal infections (Athlete's Foot, Yeast Infection, Jock Itch, Ringworm) under Body Invaders, but none of the candidates cover fungi/infections; Hope's Page on fighting viruses is the closest thematically yet still not a match.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_parasites/": {
+    "winner_index": 0,
+    "confidence": "none",
+    "reasoning": "The page is about Body Invaders/Parasites ('Sneaky Hitchhikers'), but no candidate covers parasites; candidate 0 is the closest topically (body fights viruses/invaders) yet not a genuine match.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_parasites_2/": {
+    "winner_index": 1,
+    "confidence": "none",
+    "reasoning": "The Elementor page is about body invaders/parasites (head lice, pinworms, giardiasis, scabies), but none of the five candidates address parasites or body invaders; closest topically is Hope's Page about the body fighting viruses, though it remains a weak match.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_virus/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The Elementor page about 'Body Invader' viruses and fighting them off aligns with Candidate 0's 'HOW THE BODY FIGHTS VIRUSES' and 'fighter cells' content, the only candidate addressing viruses.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_invaders_virus_2/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The Elementor page is about viruses (COVID, common cold, flu, measles); Candidate 0 'Hope's Page' is the only candidate that mentions viruses ('HOW THE BODY FIGHTS VIRUSES'), though it focuses on fighter cells rather than the virus cards shown here.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_parts_page_1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'TK Body Parts' has on-canvas text 'LEARN YOUR BODY PARTS!' matching the page's main heading, plus a 'Page 1 (Robot Version)' frame and 'Dr. Reflex'-style body parts theme.",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_parts_page_3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'TK Body Parts' has frames Head, Torso, Limbs and on-canvas text TORSO, matching the page about the torso and connected limbs.",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_parts_page_4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'TK Body Parts' contains a 'Limbs' frame within Head/Torso/Limbs/End structure, matching this 'Body_Parts_page_4' page about LIMBS (arms, legs, hands, feet, fingers).",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_parts_page_5/": {
+    "winner_index": 3,
+    "confidence": "low",
+    "reasoning": "Candidate 3 'TK Body Parts' has a 'LEARN YOUR BODY PARTS!' theme with an explicit 'End' frame that fits a final congratulations page (page_5), but topic overlap is generic across all candidates.",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/body_parts_page2/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 'LEARN YOUR BODY PARTS!' has a dedicated 'Head' frame and highest TF-IDF score, matching this page's focus on the head and its features (ears, eyes, nose, mouth).",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/bodytomic-head/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 has BRAIN as prominent on-canvas text and a HEAD frame (plus TUMMY/CHEST/BOTTOM body sections), aligning with the Bodytomic Head page's brain/teeth/tongue head-part focus; highest TF-IDF among the body-parts designs.",
+    "picked_file": "Feven   Body Parts Design_Black   White"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/bodytomic-head-home/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The page is about 'what's inside your head and neck' (Bodytomic Head), and Candidate 0 has a 'Head' frame/section about body parts, but none of the candidates specifically match the Bodytomic Head topic.",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/bones/": {
+    "winner_index": 2,
+    "confidence": "low",
+    "reasoning": "Candidate 2 'Round Body Parts' explicitly lists 'Bones' in its prominent on-canvas text, the only candidate mentioning bones, though none is dedicated solely to the bones topic.",
+    "picked_file": "Round Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/bones_learn/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The page 'Bones_learn' best aligns with Candidate 0 'Round Body Parts', whose prominent on-canvas text explicitly includes 'Bones'; no candidate is clearly a dedicated bones-learning page.",
+    "picked_file": "Round Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/bottom-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 is named 'Bottom Body Parts' and contains on-canvas text 'Pelvic Bones | Bladder | Rectum', exactly matching the page's title and organ content.",
+    "picked_file": "Bottom Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=51799": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Bottom Body Parts' has on-canvas text Pelvic Bones, Bladder, Rectum and left/right arrows matching the Elementor page's headings and image filenames exactly.",
+    "picked_file": "Bottom Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/bottom_body_parts_ii/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page 'Bottom_Body_Parts_II' matches Candidate 0 'Bottom Body Parts' both by file name and topical content (Pelvic Bones, Bladder, Rectum are bottom body parts).",
+    "picked_file": "Bottom Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-61457/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain_Game_Alyssa' and image filenames 'Alyssa_Jason_PuzzleTile' directly match Candidate 0 'Alyssa/Jason', which references a brain puzzle game illustration matching 'Crack the Brain Puzzle!'",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' matches the page title exactly and contains 'Sports Food' and 'Astronaut Food' text matching the page headings.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-brain-p1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain vs. Muscle Food' and image filenames all begin with 'Brain_vs_Muscle_Food', directly matching Candidate 0 'Brain versus Muscle Food' which includes 'Astronaut Food' text and Brain/Muscle frames.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-brain-p2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' directly matches the page topic 'Brain vs. Muscle Food' and the page's image filenames all begin with 'Brain_vs_Muscle_Food', with frames named Brain, Muscle, Sports Food aligning to the athletes/sports theme.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-brain-p3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page is 'Brain vs. Muscle Food' (image filenames all prefixed Brain_vs_Muscle_Food), matching Candidate 0 'Brain versus Muscle Food' with frames named Brain, Muscle, and food-related content.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-brain-p4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain vs. Muscle Food' directly matches Candidate 0's file name 'Brain versus Muscle Food' and its frame names (Brain versus Muscle, Brain, Muscle), confirming the same design source.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-brain-p5/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' directly matches the Elementor page topic 'Brain vs. Muscle Food' with frames named Brain and Muscle.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-muscle-p1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' directly matches the Elementor title 'Brain vs. Muscle Food' and contains 'Astronaut Food'/'Sports Food' aligning with the muscle food for astronauts theme.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-muscle-p2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' directly matches the page title 'Brain vs. Muscle Food' and image filenames; it contains Brain/Muscle frames and Sports Food text aligning with 'Muscle Food for Athletes'.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-muscle-p3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' directly matches the page title 'Brain vs. Muscle Food' and its image filename prefix Brain_vs_Muscle_Food, with Brain/Muscle frames and food topic alignment.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-muscle-p4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain vs. Muscle Food' and image filenames (Brain_vs_Muscle_Food_*) directly match Candidate 0 'Brain versus Muscle Food' with frames named 'Brain versus Muscle', 'Brain', 'Muscle'.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain-vs-muscle-food-muscle-p5/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Brain versus Muscle Food' directly matches the page's 'Brain_vs_Muscle_Food' image prefix and the Brain/Muscle/food theme, with frames named Brain and Muscle.",
+    "picked_file": "Brain versus Muscle Food   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-77082/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain_Game_Alyssa' and image 'Alyssa_Jason_Brain_Test' directly match Candidate 0 'Alyssa/Jason' which features brain illustrations (Cerebrum, Cerebellum, etc.) and PLAY game elements.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain_game_alyssa_11/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page URL/title 'brain_game_alyssa_11' and image 'Alyssa_Jason_ProgressFill.svg' directly match Candidate 0 'Alyssa/Jason', which is a brain-themed puzzle game with PLAY buttons and progress elements.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain_game_alyssa_3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain_Game_Alyssa' and image 'Alyssa_Jason_Cerebrum_With_Text.svg' directly match Candidate 0 ('Alyssa/Jason') which mentions Cerebrum illustrations and a puzzle game with PLAY buttons.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain_gaem_alyssa_7/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The file name 'Alyssa/Jason' matches the page's image 'Alyssa_Jason_Cerebellum.png' and the candidate explicitly references cerebellum, brain stem, and a balance beam puzzle game, aligning with this brain game page.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain_game_alyssa_8/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page title 'Brain_Game_Alyssa' matches Candidate 0's file name 'Alyssa/Jason', and image 'Alyssa_Jason_Balancing_Thermometer.svg' aligns with the candidate's balance beam game and brain-region illustration content.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain_game_alyssa_9/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Brain_Game_Alyssa' and image 'Alyssa_Jason_Brain_Steam_Congrats.png' directly match Candidate 0 ('Alyssa/Jason'), which features brain anatomy and a puzzle game with PLAY buttons.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-59024/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page title 'Brain_Game_Alyssa_Title' and images (Alyssa_Jason_Cerebellum.svg, Alyssa_Jason_Title_Text.png) directly match Candidate 0's file name 'Alyssa/Jason', which references brain parts (Cerebrum, Cerebellum) and a puzzle game.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/brain_game_alyssa5/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is 'Brain_Game_Alyssa' with image 'Alyssa_Jason_Generic_Congrats.png' and 'LET'S GO!!!' text; Candidate 0 is file 'Alyssa/Jason' featuring a brain puzzle game with 'PLAY!!' buttons and brain anatomy illustrations.",
+    "picked_file": "Alyssa/Jason"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=46194": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames all use the 'laughing_organs_' prefix, directly matching Candidate 0's file name 'Laughing Organs Ruyi'.",
+    "picked_file": "Laughing Organs   Ruyi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/breaking-it-down-organs/": {
+    "winner_index": 1,
+    "confidence": "medium",
+    "reasoning": "The Elementor title 'Breaking it down organs' directly matches Candidate 1's file name 'Break it Down/Breathing Organs', making it the strongest name alignment despite sparse page content.",
+    "picked_file": "Break it Down/Breathing Organs   Katie"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=75185": {
+    "winner_index": 2,
+    "confidence": "high",
+    "reasoning": "Candidate 2's file name 'Andy - Cartoon Page' directly matches the Elementor page title 'Cartoon Page', a strong exact-name signal.",
+    "picked_file": "Andy   Cartoon Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/celebrity-eating/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Good Eating Designs' contains 'Celebrity Diet', 'Celebrity: Athletes Food', and 'Celebrity: Actors Food' which directly matches the Celebrity Eating page featuring athletes/celebrities and food groups like Fruits & veggies.",
+    "picked_file": "Good Eating Designs   Ingrid"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/cells-in-the-human-body/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Cells in the Human Body' matches the page title exactly, and its on-canvas text 'I'm Adele the cell...' and 'Let's talk about the cells in the immune system!' are verbatim matches to the page content.",
+    "picked_file": "Cells in the Human Body   Yash"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=48077": {
+    "winner_index": 2,
+    "confidence": "low",
+    "reasoning": "No candidate is titled 'Chest Body Parts'; candidate 2 (Lungs MEDKids) overlaps with chest content like trachea and lungs/respiratory system, but is specifically about lungs rather than the full chest, so this is a weak topical match.",
+    "picked_file": "Saurabh   Lungs MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g1/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Both candidates 0 and 1 share the 'Colors Inside of You' title, but candidate 0 ('Part I') has prominent on-canvas color text RED/PINK/BLUE matching the page's color theme and Emotion_red/Emotion_blue images, plus an audio/arrow header structure typical of these G-level pages.",
+    "picked_file": "Colors Inside of You   Part I"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g2/": {
+    "winner_index": 1,
+    "confidence": "medium",
+    "reasoning": "Both candidates 0 and 1 are 'Colors Inside of You'; candidate 1 has on-canvas color text (RED/PINK/BLUE) and left/right arrow icons matching the page's color theme and Vector_arrow_left/right images.",
+    "picked_file": "Colors Inside of You   Part I"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g2-tier2/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Both candidates 0 and 1 are 'Colors Inside of You'; candidate 0's on-canvas text RED/PINK/BLUE directly matches the page's visible color text (RED, color rectangles) and topic, making it the strongest evidence match.",
+    "picked_file": "Colors Inside of You   Part I"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g3-tier3/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Both candidates 0 and 1 share the 'Colors Inside of You' title, but candidate 0 shows on-canvas color text (RED, PINK, BLUE) that directly aligns with the page's 'Why is the Heart Red'/Blood color theme.",
+    "picked_file": "Colors Inside of You   Part I"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g3-tier3-p1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Page title 'Colors Inside of You ... p1' matches Candidate 0 'Colors Inside of You Part I', and the on-canvas colors RED/PINK/BLUE align with the page's content about why the heart is red.",
+    "picked_file": "Colors Inside of You   Part I"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g3-tier3-p2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor title 'Colors Inside of You' exactly matches Candidate 0's file name; Candidate 1 is specifically 'Part I' while this page is p2, making Candidate 0 the better fit.",
+    "picked_file": "Colors Inside of You"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g3-tier3-p3/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page title 'Colors Inside of You G3' and image filenames (colors_ins_you-*) directly match Candidate 0's file name 'Colors Inside of You'; Candidate 1 is a 'Part I' variant whereas this is likely the main/other part covering lungs pink colors.",
+    "picked_file": "Colors Inside of You"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g3-tier3-p4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Colors Inside of You G3' and image prefixes 'colors_ins_you' directly match Candidate 0's file name 'Colors Inside of You'; Candidate 1 is only Part I with different content (RED/PINK/BLUE) while this page covers bones/brain/nerve topics.",
+    "picked_file": "Colors Inside of You"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Colors Inside of You' directly matches the Elementor page title 'Colors Inside of You G4', with highest TF-IDF score; Candidate 1 is a 'Part I' variant of the same series.",
+    "picked_file": "Colors Inside of You"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-g4-tier4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page 'Colors Inside You' with color/organ exploration (RED, HEART) matches Candidate 0 'Colors Inside of You Part I' featuring RED, PINK, BLUE color text and header/audio navigation icons.",
+    "picked_file": "Colors Inside of You   Part I"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/colors-inside-of-you-tier_bottom/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Colors Inside of You' exactly matches the page title and topic, with the highest TF-IDF score by far.",
+    "picked_file": "Colors Inside of You"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/fruit/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' has frames named Orange Fruit, Yellow Fruit, and Red and Blue Fruit, directly matching the Cool Fruits page's color-based fruit sections (Orange/Red/Yellow/Blue Fruit).",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/green-fruit/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' has frame names for colored fruits (Red and Blue Fruit, Orange Fruit, Yellow Fruit) matching this 'Green Fruit' page in a fruit-by-color series; other candidates concern organs or body parts, not fruits.",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nuts_one_fruit/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' has on-canvas text ALMOND, BRAZIL NUT, CASHEW and a frame named 'Nuts - One', matching the page's headings and 'nuts_one_fruit' URL exactly.",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nuts_two_fruits/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' has frames 'Nuts - One', 'Nuts - Two', and fruit sections plus nut text (ALMOND, BRAZIL NUT, CASHEW), directly matching the page about fruits and nuts (PEANUT, PECAN, PISTACHIO) titled 'Cool Fruits Nuts Two'.",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/orange-fruit/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' explicitly contains an 'Orange Fruit' frame plus other fruit/nut sections, directly matching the Elementor 'Orange Fruit' page about fruits affecting the body.",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/red-and-blue-fruit/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' contains a frame named 'Red and Blue Fruit' alongside Orange and Yellow Fruit frames, directly matching the page's red/blue fruit topic and the 'Fruit_swinging_Orange' imagery.",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/yellow-fruit/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fruit Page Alaa' contains frame names 'Yellow Fruit', 'Orange Fruit', and 'Red and Blue Fruit' plus the same 'material-symbols:download-rounded' icon, directly matching this yellow fruit page about how fruits affect your body.",
+    "picked_file": "Fruit Page   Alaa"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/copycat-organs-and-lost-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Copycat Organs Atul' directly matches the Elementor page title 'Copycat Organs and Lost Organs' and topic of duplicate/paired organs.",
+    "picked_file": "Copycat Organs   Atul"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/desktop-64/": {
+    "winner_index": 4,
+    "confidence": "none",
+    "reasoning": "The Elementor page is a YouTube-style video homepage with category/age-range sections, but none of the candidates cover this topic; candidate 4 only shares the 'Desktop -' frame naming convention, not the content.",
+    "picked_file": "Supriya   Healthy vs Damaged Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/digestive-system/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Digestive System' directly matches the page title and topic, with frame names like 'Digestive System 1', 'Audio Icon', 'Intestines', and 'Kidney, bladder' matching the page's image filenames.",
+    "picked_file": "Digestive System"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-28356/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page is 'DOCREQ Page A' with image filenames 'Doctor_Reqs_image_5.png' and 'Doctor_Reqs_image_3.png', directly matching Candidate 4 'Doctor Reqs Katya (Final)'.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-b/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames are all 'Doctor_Reqs_image_X.png', directly matching the Figma file 'Doctor Reqs Katya (Final)'.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-l/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_29.png, etc.) directly match Candidate 4 'Doctor Reqs Katya (Final)', confirming this is the DOCREQ source design.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-m/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_20.png, Doctor_Reqs_image_17.png) directly match Candidate 4 'Doctor Reqs - Katya (Final)', confirming it as the design source.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-o/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_30.png) directly match the 'Doctor Reqs Katya (Final)' Figma file, which is the obvious source for these doctor requirement resource pages.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-p/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_14.png) directly match candidate 4 'Doctor Reqs Katya (Final)', confirming it as the Doctor Requirements design source.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-r/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The image filenames 'Doctor_Reqs_image_5.png' and 'Doctor_Reqs_image_28.png' directly match Candidate 4 'Doctor Reqs Katya (Final)', confirming this is the design behind the doctor requirements resources page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-s/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames (Doctor_Reqs_image_5.png, etc.) directly match Candidate 4 'Doctor Reqs Katya (Final)', confirming it as the design source for this DOCREQ resources page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-t/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames (Doctor_Reqs_image_5.png, _32, _18) directly match the Figma file 'Doctor Reqs Katya (Final)', which is clearly the design source for this Doctor Requirements resources page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-u/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page's image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_16.png) directly match Candidate 4 'Doctor Reqs Katya (Final)', confirming it's the design source for this DOCREQ page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-w/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The image filenames Doctor_Reqs_image_5.png and Doctor_Reqs_image_13.png directly match candidate 4 'Doctor Reqs Katya (Final)', which is the source for this DOCREQ page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreq-page-z/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page's image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_35.png) directly match Candidate 4 'Doctor Reqs Katya (Final)', confirming the topic alignment with this DOCREQ resources page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=27859": {
+    "winner_index": 2,
+    "confidence": "medium",
+    "reasoning": "Candidate 2's prominent on-canvas text 'Articles | Website | Videos' directly mirrors the page's heading 'Videos | Website | Articles' and 'Discover Videos | Articles + Websites' sections about being a doctor.",
+    "picked_file": "RET MedKids File E"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreqs-page-all/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "The Elementor page is titled 'DOCREQS' with image filenames like 'Doctor_Reqs_image_5.png', directly matching Candidate 1 'Doctor Reqs Katya (Final)'.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreqs-page-c/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor image filenames 'Doctor_Reqs_image_5.png' and 'Doctor_Reqs_image_10.png' directly match Candidate 4 'Doctor Reqs Katya (Final)', confirming it as the design source for this DOCREQS page.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreqs-page-f/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page's image filenames (Doctor_Reqs_image_5.png, Doctor_Reqs_image_12.png) directly match Candidate 4 'Doctor Reqs Katya (Final)', which is the Doctor Requirements design source.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/docreqs-page-k/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page's image filenames (Doctor_Reqs_image_5.png, etc.) and 'DOCREQS' title directly match Candidate 4 'Doctor Reqs Katya (Final)'.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/doctor-reqs/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "The Elementor page is titled 'Doctor Reqs' and Candidate 1's file name is 'Doctor Reqs Katya (Final)', a direct title match.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=46529": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The Drinking Organs page covers mouth, esophagus, stomach, small intestine, kidneys—matching Candidate 0's Digestive System frames (mouth, esophagus, Intestines, Kidney, bladder), the only candidate covering this organ pathway for processing food/drink.",
+    "picked_file": "Digestive System"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/doctor_reqs_part_2_activity_cake/": {
+    "winner_index": 3,
+    "confidence": "medium",
+    "reasoning": "The page heading 'Emergency Medical Technician' and title 'Doctor_Reqs_Part_2' align with Candidate 3 'Feven MEDKids (EMT) Requirements', which is the EMT requirements landing page design.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-27760/": {
+    "winner_index": 2,
+    "confidence": "low",
+    "reasoning": "The Elementor page is a generic Medkids staging page with branding 'ЯMEDkids'; Candidate 2 explicitly mentions 'K DS Menu' and is the MEDKids-branded file, making it the closest topical match despite weak content overlap.",
+    "picked_file": "Ruyi (Strong Like Series) MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-61412/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Feven MEDKids (EMT) Requirements' matches the EMS/EMT topic with 'landing page' on-canvas text and arrow/audio icons (matching EMS_Coast_Landing_Page_Arrow and carbon_touch icons), plus a dominant TF-IDF score of 39.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/ems-coast-landing-page-history/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Feven MEDKids (EMT) Requirements' explicitly references EMT/EMS landing page with 'landing page' on-canvas text and audio icons, matching the EMS Coast Landing Page title and theme.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/ems-coast-landing-page/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Feven MEDKids (EMT) Requirements' matches the EMS/EMT topic and has landing page content with left_arrow/right_arrow icons matching the page's Back_button_left/right image filenames and audio/accessibility elements.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/ems-coast-landing-the-star-of-life/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page is an EMS/EMT landing page about 'The Star of Life,' and Candidate 0 'Feven MEDKids (EMT) Requirements' contains 'landing page' options and matches the EMT/EMS topic directly.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/emt/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Feven MEDKids (EMT) Requirements' directly matches the Elementor page topic EMT (Emergency Medical Technician) on the MEDKids site.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/emt-reqs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page is titled 'EMT Reqs' and candidate 0 is 'Feven MEDKids (EMT) Requirements', a direct topic and filename match.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/emt_requirements-emergency-vehicles/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Feven MEDKids (EMT) Requirements' directly matches the Elementor page title 'EMT_Requirements – Emergency vehicles – Medkids_Staging'.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=48627": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames all use the 'laughing_organs_' prefix, directly matching Candidate 0 'Laughing Organs Ruyi' which features human body content.",
+    "picked_file": "Laughing Organs   Ruyi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/feven-emt-reqs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The file name 'Feven MEDKids (EMT) Requirements' directly matches the page title 'Feven EMT Reqs – Medkids_Staging', and the topic (EMS/Star of Life) aligns with EMT requirements.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=60612": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "The page title 'Feven_Body_Parts_Color_Design' directly matches Candidate 1 'Feven Body Parts', which discusses colored characters (pink/white brain, tongue, intestine) and body parts in head/chest/tummy/bottom sections, aligning with the inside/outside body content; the black & white version (Candidate 2) is the wrong color variant.",
+    "picked_file": "Feven   Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/fire-fighter-main/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page is about firefighters/EMS (Fire Fighter Main, EMS COAST), and Candidate 0 'Feven MEDKids (EMT) Requirements' is the only EMT/emergency-medical-themed file with landing page layouts and arrow/audio icons matching the page's Arrow images; others cover unrelated body/organ topics.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/fire-fighter-one/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 'Feven MEDKids (EMT) Requirements' aligns with the EMS/EMT firefighter theme and the Medkids_Staging branding, while no other candidate relates to firefighters or the Maltese Cross.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/firefighter_history_two/": {
+    "winner_index": 0,
+    "confidence": "none",
+    "reasoning": "The page is about firefighter history with timeline dates and fire-fighting imagery; none of the candidates address firefighting. Candidate 0 is the only MEDKids landing-page file but covers EMT requirements, not firefighter history.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/five_senses/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "Candidate 1 'Five Senses - Bowen' directly matches the page topic with detailed text about touch receptors and individual senses (Taste, Touch), aligning with the Five Senses page content and circle images for each sense.",
+    "picked_file": "Five Senses   Bowen"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/five_senses_hearing/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page is a 'Five Senses' hearing sub-page, and Candidate 0 'Five Senses Bowen' is the only file covering the five senses topic (touch, taste, etc.) with the kawaii sense-character style matching the page's image filenames (210705_Sense_kawaii).",
+    "picked_file": "Five Senses   Bowen"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/five_senses_sight/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page is about eyes/sight ('I'm an eye', 'learn more about your eyes'), and Candidate 4 'Eyes Design (Chenlin)' explicitly contains 'How the eyes works', 'Meet the Eyes', and 'Cornea'.",
+    "picked_file": "Eyes Design (Chenlin)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/five_senses_smell/": {
+    "winner_index": 3,
+    "confidence": "high",
+    "reasoning": "Candidate 3 'Nose - Joyce W' is explicitly about the nose with frames 'How the Nose Works', matching the smell/nose page about Rose the nose.",
+    "picked_file": "Nose   Joyce W"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/five_senses_taste/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Five Senses Bowen' explicitly contains taste/touch sense content ('Improving Tips (Taste)', 'Touch...receptors') matching the page's Five Senses Taste topic, while others are about lungs, fingers/toes, or tiny body parts.",
+    "picked_file": "Five Senses   Bowen"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/five_senses_touch/": {
+    "winner_index": 1,
+    "confidence": "medium",
+    "reasoning": "Candidate 1 'Five Senses Bowen' contains the exact verbatim touch text from the page ('Your skin has receptors that react to things when you touch them!') and a dedicated Touch section, matching the Five_Senses_Touch page theme.",
+    "picked_file": "Five Senses   Bowen"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/games/": {
+    "winner_index": 3,
+    "confidence": "high",
+    "reasoning": "Candidate 3 'Ana Games MEDKids' directly matches the page title 'Games – Medkids_Staging' in both topic (games) and brand (MEDKids).",
+    "picked_file": "Ana   Games MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/games-board-games-details/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page is 'Games – Board Games Details – Medkids' and Candidate 0 'Ana Games MEDKids' directly matches the Medkids games topic and naming.",
+    "picked_file": "Ana   Games MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/games-board-games-details-copy/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page is 'Games – Board Games Details' for Medkids_Staging, and Candidate 0 'Ana Games MEDKids' directly matches the games/MEDKids topic and branding.",
+    "picked_file": "Ana   Games MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/category-results-games/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The Elementor page is about Games (Boardgame, Rush M.D.) and candidate 4 'Ana Games MEDKids' is the only one explicitly about games, matching the page's topic.",
+    "picked_file": "Ana   Games MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/gassy-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 ('Copycat Organs Atul') has prominent on-canvas text 'Gassy | Regrow | Organs' and the page's image filenames include 'Copycat_Organs_small_intestine.png', directly tying it to this Gassy Organs page.",
+    "picked_file": "Copycat Organs   Atul"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=47470": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames all use the 'laughing_organs_' prefix, directly matching Candidate 0's file name 'Laughing Organs Ruyi'; the 'Giggly Lungs' title aligns with the laughing organs theme.",
+    "picked_file": "Laughing Organs   Ruyi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/gu/": {
+    "winner_index": 1,
+    "confidence": "low",
+    "reasoning": "The page 'Gu' appears to be a hub/menu listing navigation destinations (Doctor's ZOO, Hospital Admin, Nurses Playground, EMS Coast, OtherWise Path), best matching the Home Page Iteration file with menu and homepage layout; no candidate is a clear topical match.",
+    "picked_file": "Home Page Iteration 10242023"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=46876": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor image filenames all start with 'laughing_organs_' matching Candidate 0 'Laughing Organs Ruyi', and the page's happy heart/laughter theme aligns with this file by the same designer.",
+    "picked_file": "Laughing Organs   Ruyi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/hard-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Hard Body Parts' and frame 'HARD BODY PARTS' exactly match the Elementor page title, with the highest TF-IDF score of 88.7.",
+    "picked_file": "Hard Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=46358": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page title 'Hard Body Parts' and headings match Candidate 0's file name 'Hard Body Parts' and frame 'HARD BODY PARTS' exactly, with the highest TF-IDF score.",
+    "picked_file": "Hard Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/healthy-vs-damaged-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Healthy vs Damaged Organs' exactly matches the page title, and its on-canvas text about healthy/unhealthy lungs and gallbladder directly matches the page's headings.",
+    "picked_file": "Supriya   Healthy vs Damaged Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The Elementor page is a generic staging homepage with placeholder text ('Please dont work here') and no specific topic; Candidate 0 is the closest as a 'Home Page' design, but no candidate clearly matches the staging placeholder content.",
+    "picked_file": "Home Page Iteration 10242023"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/home_page_medkids/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0's frames HEAD, TUMMY, BOTTOM, CHEST plus a 'Landing Page' section directly match the page's Head/Chest/Tummy/Bottom headings and its Home_Page role; it is the body-parts landing design.",
+    "picked_file": "Feven   Body Parts Design_Black   White"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/hospital_helper/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The page about 'hospital magicians' and exploring various medical helpers aligns loosely with Candidate 0's 'Discover the Medical Wizardry' and medical-friends/hospital theme, but no candidate is specifically a 'Hospital Helper' design covering lab techs, security, and forensic scientists.",
+    "picked_file": "Events for Kids   MEDKids (Carlos)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how-does-your-overies-work/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Elizaveta How Your Ovaries Work' directly matches the Elementor page topic about how ovaries work, with the highest TF-IDF score of 30.1.",
+    "picked_file": "Elizaveta   How Your Ovaries Work"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=5280": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Liver TK' has near-identical text about healthy vs sick liver colors and causes (genetics, infection, alcohol abuse), exactly matching the Elementor page's liver topic and visible text.",
+    "picked_file": "Liver   TK"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=2176": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Liver TK' contains 'How the Liver Works' and discusses healthy vs sick liver, directly matching the page title 'How Sick Liver Works' and heading 'How the liver works'.",
+    "picked_file": "Liver   TK"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how-the-body-fights-viruses/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Hope's Page' has near-identical on-canvas text ('HOW THE BODY FIGHTS VIRUSES', 'Let's meet some more fighter cells!', 'Check out these resources and activities!') matching the page headings, plus the highest TF-IDF score.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=32": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Adi Gall Bladder Programming' has on-canvas text 'How Your Gall Bladder Works' and bile/intestinal hormone content, directly matching the Elementor page title and gall bladder functions.",
+    "picked_file": "Adi   Gall Bladder Programming"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/fingers-and-toes-work/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Fingers and Toes' directly matches the page title, and its on-canvas text features fingers (Finn Finger) and feet (Peet and Reet) characters about learning the fingers and toes.",
+    "picked_file": "Fingers and Toes"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how-your-fingers-work/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fingers and Toes' contains the exact matching text 'My name is Dan and I'm a hand...' and 'Finn Finger' content, plus finger diagram frames, directly matching the page's fingers content and mascots.",
+    "picked_file": "Fingers and Toes"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how-your-kidneys-work/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'How Your Kidneys Work' exactly matches the Elementor page title, and its on-canvas text 'Organs called Kidneys | What do kidneys do? | Awesome Trivia' matches the page headings precisely.",
+    "picked_file": "Ina   How Your Kidneys Work"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/skin/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Skin TK' has on-canvas text 'How Your Skin Works!' and 'What's skin?' exactly matching the Elementor page title and headings.",
+    "picked_file": "Skin   TK"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=23355": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Fingers and Toes' contains the exact on-canvas text 'I'm Peet. I'm Reet. We are feet. We help you keep your balance and rise to the challenge when you jump, run and do a jingle,' matching the Elementor page's visible text and toe/finger image filenames.",
+    "picked_file": "Fingers and Toes"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how_to_prevent_body_invaders/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 'Hope's Page' centers on 'HOW THE BODY FIGHTS VIRUSES' and fighter cells, which aligns most closely with the Body Invaders page about preventing infections; the other candidates concern anatomy, organs, or body parts unrelated to invaders/germs.",
+    "picked_file": "Hope's Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how_your_heart_works/": {
+    "winner_index": 1,
+    "confidence": "medium",
+    "reasoning": "The page is about how the heart works and pumps blood; Candidate 1 'How the Blood System Works' covers blood and the circulatory system, the closest topical match among the candidates.",
+    "picked_file": "How the Blood System Works   Adi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/how_your_lungs_work/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Saurabh Lungs MEDKids' has on-canvas text 'The Respiratory System & How The Lungs Work' and frames 'Trachea info' and 'Did you know info', directly matching the page headings (Trachea, Did you know) and topic.",
+    "picked_file": "Saurabh   Lungs MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/lamodot_dev_fix/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "The Elementor page is a generic Medkids staging dev page with no specific topic content; Candidate 0 'medkids dedication' shares the Medkids brand but there's no strong topical evidence linking any candidate to this placeholder page.",
+    "picked_file": "medkids   dedication"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/laughing-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Laughing Organs Ruyi' directly matches the Elementor page title 'Laughing Organs', with high TF-IDF score (17.9) far above others.",
+    "picked_file": "Laughing Organs   Ruyi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/lever-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Lever Body Parts' exactly matches the page title, and its frame 'LEVER BODY PARTS' plus on-canvas text Bones/Muscles/Joints align with the page headings and images.",
+    "picked_file": "Lever Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/lifeguards/": {
+    "winner_index": 0,
+    "confidence": "none",
+    "reasoning": "None of the candidates address lifeguards or beach safety; topics span EMT requirements, child anatomy, body parts, kidneys, and ovaries. Candidate 0 (EMT/landing page) is the least-bad generic match but not genuinely about this topic.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/long-body-parts/": {
+    "winner_index": 3,
+    "confidence": "high",
+    "reasoning": "Candidate 3's file name 'Long Body Parts' directly matches the Elementor page title 'Long Body Parts'.",
+    "picked_file": "Long Body Parts   Yash"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/lost_organs/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page's dialogue image filenames 'Copycat_Organs_appendix_with_dialogue.png' and 'Copycat_Organs_tailbone_with_dialogue.png' directly point to the 'Copycat Organs' Figma file (candidate 0), which also contains organ-related content with audio/arrow frames.",
+    "picked_file": "Copycat Organs   Atul"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/lungs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Saurabh Lungs MEDKids' has on-canvas text 'The Respiratory System & How The Lungs Work' and a 'Trachea info' frame, directly matching the Lungs page's 'How Your Lungs Work' heading, Trachea, and respiratory system content.",
+    "picked_file": "Saurabh   Lungs MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/medkids-book-homepage/": {
+    "winner_index": 1,
+    "confidence": "medium",
+    "reasoning": "The page is a 'Book Homepage' about exploring books ('Discover lots of fun books'), and candidate 1 'Eva Books' both has the 'Discover Books' canvas text/Bookcover frames and a file name directly about books.",
+    "picked_file": "Eva   Books"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_353/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'How Your Muscles Work MEDKids' directly matches the page topic 'Muscles in our Body' and has the highest TF-IDF score.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_main_page/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is 'muscles_work_main_page' with explore buttons, directly matching Candidate 0 'How Your Muscles Work MEDKids' which features buttons and human body content.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_1/": {
+    "winner_index": 4,
+    "confidence": "high",
+    "reasoning": "The page is 'muscles_work_page_1' about how muscles keep us moving, directly matching Candidate 4 'Wanrou How Your Muscles Work MEDKids', which aligns with the Medkids_Staging branding.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_19_20_21_22/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is about how muscles work, and Candidate 0 is explicitly titled 'How Your Muscles Work MEDKids' matching the topic and Medkids staging context.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_2/": {
+    "winner_index": 2,
+    "confidence": "high",
+    "reasoning": "The page is about how muscles work (muscles_work_page_2) and Candidate 2 is explicitly named 'How Your Muscles Work MEDKids', directly matching both the topic and the Medkids_Staging context.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 is titled 'How Your Muscles Work MEDKids' which directly matches the page topic 'muscles_work' with imagery about muscles in our body, and includes 'The Human Body' on-canvas text.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_30/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is about 'How Your Muscles Work' (biceps/triceps arm movements), directly matching Candidate 0's file name 'Wanrou How Your Muscles Work MEDKids'.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_353_to_367/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'How Your Muscles Work MEDKids' directly matches the page topic 'Muscles in our Body' and the muscles_work image filenames.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_368_to_371/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'How Your Muscles Work MEDKids' directly matches the page topic of muscles working and the Medkids staging context, while other candidates cover body parts, cells, or food.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_372/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'How Your Muscles Work MEDKids' directly matches the page topic of muscle movement and the Medkids staging context, far more specific than the generic body-parts candidates.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_375-2/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "The page is 'muscles_work_page' from Medkids_Staging, directly matching Candidate 1 'Wanrou How Your Muscles Work MEDKids', and image filenames reference skeletal muscle composition.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_376/": {
+    "winner_index": 2,
+    "confidence": "high",
+    "reasoning": "Candidate 2 is literally named 'Wanrou How Your Muscles Work MEDKids', directly matching the Elementor page about how muscles work on the Medkids staging site.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_382/": {
+    "winner_index": 3,
+    "confidence": "high",
+    "reasoning": "The page title 'muscles_work_page' directly matches Candidate 3's file name 'How Your Muscles Work MEDKids', and the Medkids_Staging branding aligns with the MEDKids design file.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_383/": {
+    "winner_index": 2,
+    "confidence": "high",
+    "reasoning": "The page is 'How Muscles Work' (muscles_work_page) on MEDKids, directly matching Candidate 2 'Wanrou How Your Muscles Work MEDKids', which references The Human Body and MEDKids.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/muscles_work_page_4_to_8/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "Candidate 1 'Wanrou How Your Muscles Work MEDKids' directly matches the page topic of how muscles work, with image filenames listing muscle names (Trapezius, Biceps, Quadriceps) aligning with the file's muscle/human body theme.",
+    "picked_file": "Wanrou   How Your Muscles Work MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=31021": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "File name 'Noisy Organs' exactly matches the page title, and frame names include 'NOISY ORGANS - outside body parts' with on-canvas text Nose/Mouth/Hands matching the page's external organs imagery.",
+    "picked_file": "Noisy Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nose/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Nose Joyce W' directly matches the nose topic, with on-canvas text 'How the nose works' and 'Check out these resources and activities!' plus Arrow button frames matching Nose_Arrowbutton.png.",
+    "picked_file": "Nose   Joyce W"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nupoor/": {
+    "winner_index": 0,
+    "confidence": "none",
+    "reasoning": "The Elementor page 'Nupoor' has only generic placeholder content (copyright, theme info) with no topical signals matching any candidate; none of the named designers/topics align with 'Nupoor'.",
+    "picked_file": "Elizaveta   How Your Ovaries Work"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=29146": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "Candidate 1 is the Nursing requirements file with frames named 'Nurse landing page sketch', 'Nurse landing page2 sketch', and 'Where Nurses Work playround', directly matching the Nurse Landing Page with Playground section.",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nurse-nurse-bakery/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 is the Nursing-focused file with 'Nurse landing page' frames, 'Where Nurses Work playground,' and nurse assets, matching the Nurse's Bakery page about becoming a nurse (ADN/BSN); also highest TF-IDF score by far.",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nurse_nurse_first_aid_kit/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "Candidate 0 is the Nurse-focused design with 'Where Nurses Work playround', nurse landing pages, and Nurse Assets, matching the page's nurse first aid kit content and the Nurse_Playground image filenames.",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nurse-nurse-heart/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page is about a nurse's heart/traits, and Candidate 0 is the nursing-focused Figma file with 'Nurse Assets & Logo', 'Nurse landing page sketch', and 'Where Nurses Work playground' frames, matching the nurse theme and far higher TF-IDF score.",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=38958": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The Elementor page is about a Nurse's Library/nursing courses, and Candidate 0 is the nursing-focused Figma file with nurse landing pages, nurse assets, and nursing requirements—the closest topical match.",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nurse-nurse-playground/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's frame names include 'Where Nurses Work playround', 'Nurse landing page sketch', and 'Local hospital', directly matching the Nurse's Playground page about where nurses work (hospitals, schools, homes, clinics).",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/nurse-nurse-treasure-box/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 is the only nurse-themed file, with frames like 'Where Nurses Work playround' and 'Nurse Assets & Logo' matching the page's nurse salary/treasure island topic.",
+    "picked_file": "Joyce H. (Nursing & Hospital Administrator Reqs)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs-that-help-you-stand/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Standing Organs' directly matches the page topic 'Organs That Help You Stand' with on-canvas text STAND, BODY PARTS, and HOW DOES IT HELP, plus touch/play interaction frames matching 'TAP ON EACH BODY PART'.",
+    "picked_file": "Standing Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs-that-make-copies/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Copycat Organs Atul' directly matches the page's image prefix 'Copycat_Organs_' and the 'Organs that make Copies' theme.",
+    "picked_file": "Copycat Organs   Atul"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs-that-make-copies-copy/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Copycat Organs Atul' directly matches the page's 'Copycat_Organs' image filenames and 'Organs that make Copies' title.",
+    "picked_file": "Copycat Organs   Atul"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-page-63179/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page's image filenames all begin with 'Copycat_Organs_' and the topic 'Organs That Regrow' matches Candidate 0 'Copycat Organs' with on-canvas text 'Regrow Organs'.",
+    "picked_file": "Copycat Organs   Atul"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs-you-cant-live-without/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Organs You Can't Live Without' exactly matches the page title, and its on-canvas text (Heart, Lungs, Kidneys) aligns with the page's organ images (brain, heart, lungs).",
+    "picked_file": "Adi   Organs You Don't Need/Organs You Can't Live Without"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body/": {
+    "winner_index": 3,
+    "confidence": "low",
+    "reasoning": "The page is a cartoon-style overview of human body organs with clickable 'friends', and Candidate 3 'Cartoon Page' lists organ names (Bladder, Blood System) plus button components matching the interactive organ-selection layout.",
+    "picked_file": "Andy   Cartoon Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body-sm/": {
+    "winner_index": 3,
+    "confidence": "low",
+    "reasoning": "The page is an organs-of-the-body overview with cartoon 'friends' linking to organs; Candidate 3 'Cartoon Page' lists organ navigation (Bladder, Blood System) and a HERO, fitting better than the more specific organ files, though none is a clear title match.",
+    "picked_file": "Andy   Cartoon Page"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_external2/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page is about external organs of the human body (feet, legs); Candidate 0 'Body Parts Design' explicitly has 'INTERNAL'/'EXTERNAL' text and body-part frames (HEAD, TUMMY, BOTTOM, CHEST), aligning with the external body-parts theme.",
+    "picked_file": "Feven   Body Parts Design_Black   White"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_internal_organs_v2/": {
+    "winner_index": 1,
+    "confidence": "low",
+    "reasoning": "The page covers internal abdominal organs including stomach and spleen; Candidate 1 'Tummy Organs' explicitly lists Spleen (and liver/gallbladder), matching the tummy-area organ focus, though heart isn't covered.",
+    "picked_file": "Tummy Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_internal_organs1/": {
+    "winner_index": 4,
+    "confidence": "medium",
+    "reasoning": "The page's dominant content is about the stomach and pancreas (digestive/belly organs), matching the 'Tummy Organs' file which covers abdominal organs like liver, gallbladder, and spleen.",
+    "picked_file": "Tummy Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_internal_organs2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Healthy vs Damaged Organs' explicitly covers Healthy/Sick Gallbladder and organ health diseases, directly matching the page's liver/gallbladder content with sick vs healthy liver/gallbladder images.",
+    "picked_file": "Supriya   Healthy vs Damaged Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_version_2_main_page/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Farhana Organs of the Human Body' directly matches the Elementor page title and topic about organs of the human body.",
+    "picked_file": "Farhana   Organs of the Human Body"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_version_2_section_2_2/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "Candidate 1 file name 'Farhana Organs of the Human Body' directly matches the Elementor page title 'Organs_Of_The_Human_Body' and its organ image filenames (heart, brain, lungs, liver, etc.).",
+    "picked_file": "Farhana   Organs of the Human Body"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_of_the_human_body_version_2_section_3_1_external_organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'organs of the human body...external organs' directly matches Candidate 0 'Farhana Organs of the Human Body', which has the highest TF-IDF score and exact topic alignment.",
+    "picked_file": "Farhana   Organs of the Human Body"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_that_help_you_stand/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Standing Organs' matches the page topic 'Organs That Help You Stand' with identical on-canvas text (STAND, BODY PARTS, HOW DOES IT HELP?) and the carbon:touch-1-filled frame matching the page's carbontouch1filled image.",
+    "picked_file": "Standing Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organs_you_dont_need_trial/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Organs You Don't Need/Organs You Can't Live Without' directly matches the page title and topic 'ORGANS YOU DON'T NEED', sharing the same navigation/audio frame structure.",
+    "picked_file": "Adi   Organs You Don't Need/Organs You Can't Live Without"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/organsthathelpyoustand/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Standing Organs' directly matches the page topic 'Organs That Help You Stand,' with on-canvas text STAND, BODY PARTS, HOW DOES IT HELP, and frame 'carbon:touch-1-filled' matching the page image 'carbontouch1filled.png.'",
+    "picked_file": "Standing Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/pancreas/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Kavya Pancreas' directly matches the Elementor page topic of Pancreas, with the highest TF-IDF score of 31.2.",
+    "picked_file": "Kavya   Pancreas"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/pancreas-working/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Kavya Pancreas' directly matches the Elementor page topic 'Pancreas Working' and has by far the highest TF-IDF score (27.9).",
+    "picked_file": "Kavya   Pancreas"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/pancreas-working-design/": {
+    "winner_index": 2,
+    "confidence": "high",
+    "reasoning": "The page is about the pancreas working/biliary tree, and Candidate 2 is the file 'Kavya Pancreas' — a direct topic match.",
+    "picked_file": "Kavya   Pancreas"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/pancreas_page3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is about the pancreas (title 'Pancreas_Page3', images and text referencing pancreas anatomy), and Candidate 0 is named 'Kavya Pancreas' with by far the highest TF-IDF score.",
+    "picked_file": "Kavya   Pancreas"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/paramedics/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "The Elementor page is about Paramedics (EMTs/EMC Coast), and Candidate 1 is the 'Feven MEDKids (EMT) Requirements' file — directly matching the paramedic/EMT topic and the Medkids staging context.",
+    "picked_file": "Feven MEDKids (EMT) Requirements"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/pet_doctor_pairs/": {
+    "winner_index": 0,
+    "confidence": "low",
+    "reasoning": "None of the candidates is clearly a 'pet doctor pairs' matching game, but Candidate 0 ('Doctor Reqs Katya') has by far the highest TF-IDF and a doctor theme, making it the least-bad match.",
+    "picked_file": "Doctor Reqs   Katya (Final)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/pumping-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Pumping organs' exactly matches the page title, and its on-canvas text discusses the heart, lungs, and other pumping organs directly.",
+    "picked_file": "Pumping organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/round-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Round Body Parts' exactly matches the page title and contains matching on-canvas text (Eyes, Bones) and frame name 'ROUND BODY PARTS'.",
+    "picked_file": "Round Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/sample-page/": {
+    "winner_index": 4,
+    "confidence": "none",
+    "reasoning": "The Elementor page is a generic WordPress 'Sample Page' placeholder with no real topic content, so none of the candidates genuinely match; candidate 4 ('medkids dedication') is the least-bad pick due to the shared 'medkids' branding.",
+    "picked_file": "medkids   dedication"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/small-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Small Body Parts' exactly matches the page title and its frame names 'SMALL BODY PARTS' plus 'TEETH' text align with the page's content.",
+    "picked_file": "Small Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/smart-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Smart Body Parts' matches the page title exactly, and its on-canvas text (Brain, Nerves, Ears) aligns with the page's slider images for Brain, Eyes, Ears, Muscles, Nerves, Skin.",
+    "picked_file": "Smart Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/spinal-cord-2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Jeremiah How Your Spinal Cord Works' directly matches the page topic (Spinal Cord) and the heading 'How the Spinal Cord Works'.",
+    "picked_file": "Jeremiah   How Your Spinal Cord Works (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/spinal-cord/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'How Your Spinal Cord Works' directly matches the page's spinal cord topic, with the highest TF-IDF score and clear title alignment.",
+    "picked_file": "Jeremiah   How Your Spinal Cord Works (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/squiggle-body-parts-2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Squiggly Body Parts' matches the page title exactly and its on-canvas text (Colon, Nerves, Small Intestine) aligns with the page headings and image filenames.",
+    "picked_file": "Squiggly Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/squishy-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Squishy Organs Supriya' directly matches the page title 'Squishy organs' with 'SQUISH!', 'HEART', 'BRAIN' on-canvas text matching the page's squishy organs theme and image filenames.",
+    "picked_file": "Squishy Organs   Supriya"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=34671": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Stomach Joyce W' directly matches the Stomach page with frame 'How your stomach works' and text about upset stomach, heartburn, and stomach acids — aligning perfectly with the page headings.",
+    "picked_file": "Stomach   Joyce W"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=46408": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Strawberry Shaped Organs' and frame names exactly match the Elementor page title and topic.",
+    "picked_file": "Strawberry Shaped Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/stretchy-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Stretchy Body Parts' and frame 'STRETCHY BODY PARTS' exactly match the page title and topic, with overlapping content like Muscles and Ligaments.",
+    "picked_file": "Stretchy Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/strong-like-celebrities/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Ruyi (Strong Like Series)' contains the exact on-canvas text 'Strong Like Your Favorite celebrities' matching the page's visible text and title.",
+    "picked_file": "Ruyi (Strong Like Series) MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/strong-like-celebrities-p1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Ruyi (Strong Like Series) MEDKids' and on-canvas text 'Strong Like Your Favorite celebrities' directly match the page title 'Strong Like Celebrities' and its 'What Do Celebrities Do To Keep Healthy?' heading.",
+    "picked_file": "Ruyi (Strong Like Series) MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/strong_like_astronauts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Strong Like Astraunts' and on-canvas text 'Strong Like Astronauts 🚀', 'Day 1', 'Day 3' directly match the page title and its 5-Day Challenge content.",
+    "picked_file": "Strong Like Astraunts   Jannie"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/strong-like-celebrities-duplicate-54871/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Ruyi (Strong Like Series) MEDKids' has on-canvas text 'Strong Like Your Favorite celebrities' matching the page's exact heading and title.",
+    "picked_file": "Ruyi (Strong Like Series) MEDKids"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-68616/": {
+    "winner_index": 0,
+    "confidence": "none",
+    "reasoning": "The page is about swimming body parts (freestyle, backstroke, gliding through water), but none of the candidates address swimming—they cover generic, triangle, round, or big body parts topics.",
+    "picked_file": "TK   Body Parts (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/talking-organs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Talking Organs' exactly matches the page title, and its on-canvas text (Heart, Brain, Stomach) aligns with the page's organ content.",
+    "picked_file": "Talking Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=56777": {
+    "winner_index": 1,
+    "confidence": "low",
+    "reasoning": "Candidate 1 (Five Senses) explicitly discusses taste and touch receptors, the closest topical match to a Taste Anatomy page; no candidate is specifically dedicated to taste/tongue anatomy.",
+    "picked_file": "Five Senses   Bowen"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=57686": {
+    "winner_index": 2,
+    "confidence": "low",
+    "reasoning": "The page concerns taste anatomy and tongue structure; Candidate 2 'Five Senses' explicitly covers the Taste sense, making it the most topically aligned, though no candidate specifically depicts tongue structure.",
+    "picked_file": "Five Senses   Bowen"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/elementor-67949/": {
+    "winner_index": 1,
+    "confidence": "high",
+    "reasoning": "Candidate 1 (Stomach Cove Assignment) has prominent on-canvas text 'Tasty Food' and 'Order Up!', directly matching the Elementor page title 'Tasty-Food' and its food/recipe theme.",
+    "picked_file": "Stomach Cove Assignment   Mark"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/testpage_modal/": {
+    "winner_index": 0,
+    "confidence": "none",
+    "reasoning": "The Elementor page is a generic test/modal page ('Welcome to Js', 'Accessibility') with no specific topic matching any candidate; none align with ovaries, activities, events, homepage, or exercise content.",
+    "picked_file": "Elizaveta   How Your Ovaries Work"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/the_otherwise_path/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The file name 'Vamsi OtherWise Path Reqs' directly matches the Elementor page title 'The OtherWise Path'.",
+    "picked_file": "Vamsi   OtherWise Path Reqs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/the_otherwise_path_reqs/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0's file name 'Vamsi OtherWise Path Reqs' directly matches the Elementor page title 'The_OtherWise_Path_reqs', and it has by far the highest TF-IDF score (70.8).",
+    "picked_file": "Vamsi   OtherWise Path Reqs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=44769": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Thumping Body Parts' exactly matches the page title, and its canvas text (heart, stomach) aligns with the page's organ topics.",
+    "picked_file": "Thumping Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'The Thymus' directly matches the page topic, with on-canvas text about the thymus gland, T-cells, and the thymus shrinking after puberty—aligning with the page's 'I SHRINK' theme.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'The Thymus' directly matches the page topic about the thymus gland, with frame 'Desktop - 1' aligning with the page title 'Thymus Desktop 1'.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-2/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'The Thymus' has identical on-canvas text about the thymus being a small gland that makes T-cells, and includes a 'Desktop - 2' frame matching the page title.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-3/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'The Thymus' directly matches the page topic, mentions thymus growth/puberty and has Desktop frames matching 'Thymus Desktop 3'.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-4/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Thymus Desktop 4' and all image filenames prefixed 'Thymus_' directly match Candidate 0 'The Thymus', which has frames 'Desktop - 4' and content about thymus white blood cells/T-cells.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-5/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'The Thymus' contains the exact same text ('The T-cells help your immune system fight disease and infection. This is what the inside of your thymus looks like...') and has a 'Desktop - 5' frame matching the page title.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-6/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'The Thymus' shares the exact phrase 'After puberty, the thymus starts to slowly shrink and becomes replaced by fat' and is entirely about the thymus/T-cells, matching the page title and content.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-7/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page title 'Thymus Desktop 7' and content about thymus, T-cells, and lymphocytes directly matches Candidate 0 'The Thymus' with frames named 'Desktop - 1' through 'Desktop - 5' and identical T-cell/immune-system text.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-8/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The page is about the thymus and lymph flow, and Candidate 0 'The Thymus' explicitly describes the thymus gland and lymphatic system with matching Desktop frame structure.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-desktop-9/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is 'Thymus Desktop 9' about the thymus and lymph nodes; Candidate 0 'The Thymus' has matching desktop frames and thymus-specific content about T-cells and the lymphatic system.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/thymus-wireframe-1/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page is titled 'Thymus Wireframe' and Candidate 0 'The Thymus' directly covers the thymus gland, lymphatic system, and T-cells—an exact topic match.",
+    "picked_file": "The Thymus"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=22744": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Thyroid Joyce W' matches exactly with the page's 'HOW THE THYROID WORKS' heading and identical text 'My name is Joy and I'm a thyroid', plus thyroid gland/cartilage frame names.",
+    "picked_file": "Thyroid   Joyce W"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/tiniest-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Tiniest Body Parts' exactly matches the page title, and its on-canvas text (Red Blood Cells, Lymphocytes, Taste Buds) matches the page headings.",
+    "picked_file": "Tiniest Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/triangle-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Triangle Body Parts' exactly matches the page title and shares on-canvas text 'Lumbar Triangle' and 'Shoulder Blade' with the page headings.",
+    "picked_file": "Triangle Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/tube-body-parts/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 file name 'Tube Body Parts' exactly matches the page title, and its on-canvas text 'Esophagus' matches the page's discussion of the esophagus.",
+    "picked_file": "Tube Body Parts"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/?page_id=43703": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 'Tummy Organs' directly matches the page title 'Tummy Organs' and shares specific organ text (Liver, Spleen, Gallbladder) with frame name 'TUMMY ORGANS'.",
+    "picked_file": "Tummy Organs"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/vegus-nerve-explanation-spinal-cord/": {
+    "winner_index": 0,
+    "confidence": "medium",
+    "reasoning": "The page is about the vagus nerve and spinal cord (URL includes 'spinal-cord', image spine.png), and Candidate 0 'How Your Spinal Cord Works' is the only candidate on the nervous-system/spinal-cord topic.",
+    "picked_file": "Jeremiah   How Your Spinal Cord Works (Copy)"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/why-do-we-laugh/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "The Elementor page's image filenames all use the 'laughing_organs' prefix, directly matching Candidate 0's file name 'Laughing Organs Ruyi'.",
+    "picked_file": "Laughing Organs   Ruyi"
+  },
+  "https://anatomyisland.org/medkidsstaging.infinityfreeapp.com/youtube/": {
+    "winner_index": 0,
+    "confidence": "high",
+    "reasoning": "Candidate 0 is literally named 'Youtube Videos MEDKids' with on-canvas text 'MEDKids Youtube Pages' and references to curated videos/cartoons, directly matching the YouTube videos page about child anatomy and medical content.",
+    "picked_file": "Youtube Videos MEDKids   Garrett"
+  }
+}

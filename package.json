@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "figma-kiwi-protocol": "github:allan-simon/figma-kiwi-protocol"
+  }
+}

@@ -1,0 +1,8 @@
+# Paste your Figma file URLs here, one per line.
+# Save this file as `figma_urls.txt` (without `.example`).
+# Only needed if you're running `kiwi_orchestrator.mjs` to extract Figma content.
+# Lines starting with `#` and blank lines are ignored.
+#
+# Example:
+# https://www.figma.com/file/ABC123xyz/My-Design
+# https://www.figma.com/design/DEF456uvw/Another-Design
